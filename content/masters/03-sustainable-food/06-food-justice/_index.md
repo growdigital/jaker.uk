@@ -21,7 +21,7 @@ modified: 2026-03-04T12:18:16+00:00
 - Food as intersectional 
 - **Ecofeminism**
 - Relationship between food justice movement and the state. Oppositional in USA (more neoliberal) and progressive in some European states.
-- What philosophical and political foundations are there for concept of justice in food justice?
+- What philosophical and political foundations are there for concept of justice in food justice? 
 - Justice and economics, justice and Marxism. Capabilities Approach. 
 - Justice and agreement to justice. Justice and power relations.
 - Human and more-than-human approaches ==Murray et al 2022==
