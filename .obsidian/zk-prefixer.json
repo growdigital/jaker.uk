@@ -1,5 +1,5 @@
 {
-  "folder": "content",
-  "template": "assets/templates/template",
+  "folder": "content/blog",
+  "template": "assets/templates/template.md",
   "format": "YYMMDD-"
 }

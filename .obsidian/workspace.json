@@ -13,7 +13,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "content/260915-activitypub-blog.md",
+                "file": "content/blog/260915-activitypub-blog.md",
                 "mode": "source",
                 "source": false
               },
@@ -99,7 +99,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "content/260915-activitypub-blog.md",
+                "file": "content/blog/260915-activitypub-blog.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -118,7 +118,7 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "content/260915-activitypub-blog.md",
+                "file": "content/blog/260915-activitypub-blog.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               },
@@ -147,7 +147,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "content/260915-activitypub-blog.md",
+                "file": "content/blog/260915-activitypub-blog.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
@@ -175,9 +175,9 @@
       "bases:Create new base": false
     }
   },
-  "active": "7e38a2ea771a2c6e",
+  "active": "708c8c2808608644",
   "lastOpenFiles": [
-    "content/260915-activitypub-blog.md",
+    "content/blog/260915-activitypub-blog.md",
     "content/assets/templates/template.md",
     "assets/templates/template.md",
     "assets/templates",
