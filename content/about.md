@@ -1,10 +1,12 @@
 ---
 title: About
-modified: 2025-10-05T20:19:57+01:00
+modified: 2026-09-15T12:23:13+01:00
 ---
 ![Grey goatee bearded man with green baseball cap](https://res.cloudinary.com/growdigital/image/upload/f_auto,w_200,r_max/v1682407166/jake-askance.jpg)
 
-## Jake Rayson
+[https://res.cloudinary.com/growdigital/image/upload/v1789467634/molly-weaving-avatar_v8qqsq.webp](https://res.cloudinary.com/growdigital/image/upload/v1789467634/molly-weaving-avatar_v8qqsq.webp)
+
+## Jake 
 I’m a wildlife forest garden designer by trade, a Biodiversity Assistant by profession, and a common ne’er do well by inclination. 
 
 Web designer in a previous life.

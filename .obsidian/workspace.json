@@ -1,70 +1,41 @@
 {
   "main": {
-    "id": "cd887ae2b1293d67",
+    "id": "c6c62f3153e6aebc",
     "type": "split",
     "children": [
       {
-        "id": "9be15f2c908eb2fd",
+        "id": "02e9bcd9cecf6f16",
         "type": "tabs",
         "children": [
           {
-            "id": "d23786bc97ffbbfe",
+            "id": "7e38a2ea771a2c6e",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "content/masters/01-environmental governance/00-assessment/People and land regenerating together - Jake Rayson 25085155.md",
+                "file": "content/260915-activitypub-blog.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "People and land regenerating together - Jake Rayson 25085155"
-            }
-          },
-          {
-            "id": "1fbd3cead365d20e",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "content/masters/01-environmental governance/00-assessment/People and land regenerating together - Jake Rayson 25085155.md",
-                "mode": "source",
-                "source": true
-              },
-              "icon": "lucide-file",
-              "title": "People and land regenerating together - Jake Rayson 25085155"
-            }
-          },
-          {
-            "id": "56b752692ef1559f",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "content/_index.md",
-                "mode": "source",
-                "source": true
-              },
-              "icon": "lucide-file",
-              "title": "_index"
+              "title": "260915-activitypub-blog"
             }
           }
-        ],
-        "currentTab": 2
+        ]
       }
     ],
     "direction": "vertical"
   },
   "left": {
-    "id": "3b027e1383077da5",
+    "id": "eb962a6e1e192011",
     "type": "split",
     "children": [
       {
-        "id": "b96209d9fce3bc82",
+        "id": "b24dc4348252880c",
         "type": "tabs",
         "children": [
           {
-            "id": "6eac94253163f7cf",
+            "id": "708c8c2808608644",
             "type": "leaf",
             "state": {
               "type": "file-explorer",
@@ -79,12 +50,12 @@
             }
           },
           {
-            "id": "4e3366ecddb1a2b6",
+            "id": "7746c93b5cc8589f",
             "type": "leaf",
             "state": {
               "type": "search",
               "state": {
-                "query": "lost words",
+                "query": "",
                 "matchingCase": false,
                 "explainSearch": false,
                 "collapseAll": false,
@@ -96,11 +67,14 @@
             }
           },
           {
-            "id": "2d57945ae7faa4a0",
+            "id": "df8f7ad07f81db58",
             "type": "leaf",
             "state": {
               "type": "bookmarks",
-              "state": {},
+              "state": {
+                "showSearch": false,
+                "searchQuery": ""
+              },
               "icon": "lucide-bookmark",
               "title": "Bookmarks"
             }
@@ -109,23 +83,23 @@
       }
     ],
     "direction": "horizontal",
-    "width": 375.5
+    "width": 300
   },
   "right": {
-    "id": "46f1d9d30118b470",
+    "id": "bf2cfb2f93dd6c42",
     "type": "split",
     "children": [
       {
-        "id": "3d4239c151aa94c7",
+        "id": "c0ff854277a29feb",
         "type": "tabs",
         "children": [
           {
-            "id": "8e83e73ac590ee0f",
+            "id": "c1c4f7f0d0a8a21b",
             "type": "leaf",
             "state": {
               "type": "backlink",
               "state": {
-                "file": "masters/01-environmental governance/00-assessment/essay.md",
+                "file": "content/260915-activitypub-blog.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -135,25 +109,25 @@
                 "unlinkedCollapsed": true
               },
               "icon": "links-coming-in",
-              "title": "Backlinks for essay"
+              "title": "Backlinks"
             }
           },
           {
-            "id": "2ed5063355e422e9",
+            "id": "19b930290d70bd9f",
             "type": "leaf",
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "masters/reading-list/_index.md",
+                "file": "content/260915-activitypub-blog.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               },
               "icon": "links-going-out",
-              "title": "Outgoing links from _index"
+              "title": "Outgoing links"
             }
           },
           {
-            "id": "26fa3f41a42d0091",
+            "id": "d027601c97b92272",
             "type": "leaf",
             "state": {
               "type": "tag",
@@ -168,18 +142,18 @@
             }
           },
           {
-            "id": "fd2eea27c5851347",
+            "id": "5db0ab093d1ba287",
             "type": "leaf",
             "state": {
               "type": "outline",
               "state": {
-                "file": "masters/reading-list/_index.md",
+                "file": "content/260915-activitypub-blog.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
               },
               "icon": "lucide-list",
-              "title": "Outline of _index"
+              "title": "Outline"
             }
           }
         ]
@@ -191,92 +165,24 @@
   },
   "left-ribbon": {
     "hiddenItems": {
-      "bases:Create new base": false,
       "switcher:Open quick switcher": false,
       "graph:Open graph view": false,
       "canvas:Create new canvas": false,
       "daily-notes:Open today's daily note": false,
       "templates:Insert template": false,
       "command-palette:Open command palette": false,
-      "zk-prefixer:Create new unique note": false
+      "zk-prefixer:Create new unique note": false,
+      "bases:Create new base": false
     }
   },
-  "active": "56b752692ef1559f",
+  "active": "7e38a2ea771a2c6e",
   "lastOpenFiles": [
-<<<<<<< HEAD
-    "content/_index.md",
-    "content/masters/03-sustainable-food/00-assessment/Connections to Place.md",
-    "content/masters/01-environmental governance/00-assessment/People and land regenerating together - Jake Rayson 25085155.md",
-    "content/masters/01-environmental governance/00-assessment/b-individual-essay.md",
-    "content/masters/03-sustainable-food/00-assessment/essay.md",
-    "content/masters/02-sustainable-transport/00-assessment/Report.md",
-    "content/masters/03-sustainable-food/06-food-justice/_index.md",
-    "content/masters/03-sustainable-food/00-assessment/250415 Connections to place.md",
-    "content/blog/260514-rebeltech-presentation.md",
-    "content/masters/03-sustainable-food/00-assessment/bwyd-a-bywyd-notes.md",
-    "content/masters/03-sustainable-food/00-assessment/bwyd-a-bywyd.md",
-    "content/masters/03-sustainable-food/00-assessment/_index.md",
-    "content/masters/03-sustainable-food/00-assessment/260311-presentation-outline.md",
-    "content/masters/03-sustainable-food/00-assessment/260303-presentation-brief.md",
-    "content/masters/03-sustainable-food/00-assessment/260406-presentation-reference.md",
-    "content/masters/03-sustainable-food/00-assessment/260304-presentation-notes.md",
-    "content/260415-food-transformation.md",
-    "masters/03-sustainable-food/00-assessment/260303-presentation-brief.sync-conflict-20260407-210006-QLP3IME.md",
-    "masters/03-sustainable-food/00-assessment/260303-presentation-brief.md",
-    "masters/01-environmental governance/00-assessment/People and land regenerating together - Jake Rayson 25085155.md",
-    "masters/01-environmental governance/00-assessment/b-individual-essay.md",
-    "masters/03-sustainable-food/00-assessment/bwyd-a-bywyd-notes.md",
-    "masters/03-sustainable-food/00-assessment/bwyd-a-bywyd.md",
-    "masters/03-sustainable-food/00-assessment/260406-presentation-reference.md",
-    "masters/03-sustainable-food/00-assessment/260304-presentation-notes.md",
-    "masters/03-sustainable-food/00-assessment/_index.md",
-    "masters/03-sustainable-food/04-food-poverty",
-    "masters/03-sustainable-food/00-assessment",
-    "masters/01-environmental governance/08-green-infrastructure",
-    "assets/year2/07-dissertation/reading",
-    "assets/year2/07-dissertation",
-    "assets/year2/06-research-methods/reading",
-    "assets/year2/06-research-methods",
-    "assets/year2/05-urban-regional/reading",
-    "assets/year2/05-urban-regional",
-    "assets/year2/04-environmental-policy/reading"
-=======
-    "content/masters/year2/07-dissertation/reading/_index.md",
-    "content/masters/year2/07-dissertation/reading",
-    "content/masters/year2/07-dissertation/_index.md",
-    "content/masters/year2/07-dissertation",
-    "content/masters/year2/06-research-methods/reading/_index.md",
-    "content/masters/year2/06-research-methods/reading",
-    "content/masters/year2/06-research-methods/_index.md",
-    "content/masters/year2/06-research-methods",
-    "content/masters/year2/05-urban-regional/reading/_index.md",
-    "content/masters/year2/05-urban-regional/reading",
-    "content/masters/year2/05-urban-regional/_index.md",
-    "content/masters/year2/05-urban-regional",
-    "content/masters/year2/04-environmental-policy/reading/_index.md",
-    "content/masters/year2/04-environmental-policy/reading",
-    "content/masters/year2/04-environmental-policy/_index.md",
-    "content/masters/year2/04-environmental-policy",
-    "content/masters/year1/misc/environment-development/reading.md",
-    "content/masters/year1/misc/environment-development/modules.md",
-    "content/masters/year1/misc/environment-development/_index.md",
-    "content/masters/year1/misc/referencing.md",
-    "content/masters/year1/misc/reading.md",
-    "content/masters/year1/misc/personal-reading.md",
-    "content/masters/year1/misc/environment-development",
-    "content/masters/year1/misc/_index.md",
-    "content/masters/year1/misc/260415-food-transformation.md",
-    "content/masters/year1/misc/260113 sustrans report meeting.md",
-    "content/masters/year1/misc/260101-relational-map.md",
-    "content/masters/year1/misc",
-    "content/masters/year1/03-sustainable-food/reading/_index.md",
-    "content/masters/year1/03-sustainable-food/08-diets-consumption/_index.md",
-    "content/masters/year1/03-sustainable-food/07-food-workers/_index.md",
-    "content/masters/year1/03-sustainable-food/06-food-justice/_index.md",
-    "content/masters/year1/03-sustainable-food/04-food-poverty/reading.md",
-    "content/masters/year1/03-sustainable-food/04-food-poverty/_index.md",
-    "content/masters/year1/03-sustainable-food/00-assessment/essay.md",
-    "content/masters/year1/03-sustainable-food/00-assessment/bwyd-a-bywyd.md"
->>>>>>> 72b0e49baa6b5b262c5b438bf28949206bedd57d
+    "content/260915-activitypub-blog.md",
+    "content/assets/templates/template.md",
+    "assets/templates/template.md",
+    "assets/templates",
+    "content/about.md",
+    "content/README.md",
+    "content/masters/03-sustainable-food/00-assessment/250415 Connections to place.md"
   ]
 }
