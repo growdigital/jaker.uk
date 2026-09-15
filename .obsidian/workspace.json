@@ -41,7 +41,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "content/masters/_index.md",
+                "file": "content/_index.md",
                 "mode": "source",
                 "source": true
               },
@@ -203,6 +203,7 @@
   },
   "active": "56b752692ef1559f",
   "lastOpenFiles": [
+<<<<<<< HEAD
     "content/_index.md",
     "content/masters/03-sustainable-food/00-assessment/Connections to Place.md",
     "content/masters/01-environmental governance/00-assessment/People and land regenerating together - Jake Rayson 25085155.md",
@@ -239,5 +240,43 @@
     "assets/year2/05-urban-regional/reading",
     "assets/year2/05-urban-regional",
     "assets/year2/04-environmental-policy/reading"
+=======
+    "content/masters/year2/07-dissertation/reading/_index.md",
+    "content/masters/year2/07-dissertation/reading",
+    "content/masters/year2/07-dissertation/_index.md",
+    "content/masters/year2/07-dissertation",
+    "content/masters/year2/06-research-methods/reading/_index.md",
+    "content/masters/year2/06-research-methods/reading",
+    "content/masters/year2/06-research-methods/_index.md",
+    "content/masters/year2/06-research-methods",
+    "content/masters/year2/05-urban-regional/reading/_index.md",
+    "content/masters/year2/05-urban-regional/reading",
+    "content/masters/year2/05-urban-regional/_index.md",
+    "content/masters/year2/05-urban-regional",
+    "content/masters/year2/04-environmental-policy/reading/_index.md",
+    "content/masters/year2/04-environmental-policy/reading",
+    "content/masters/year2/04-environmental-policy/_index.md",
+    "content/masters/year2/04-environmental-policy",
+    "content/masters/year1/misc/environment-development/reading.md",
+    "content/masters/year1/misc/environment-development/modules.md",
+    "content/masters/year1/misc/environment-development/_index.md",
+    "content/masters/year1/misc/referencing.md",
+    "content/masters/year1/misc/reading.md",
+    "content/masters/year1/misc/personal-reading.md",
+    "content/masters/year1/misc/environment-development",
+    "content/masters/year1/misc/_index.md",
+    "content/masters/year1/misc/260415-food-transformation.md",
+    "content/masters/year1/misc/260113 sustrans report meeting.md",
+    "content/masters/year1/misc/260101-relational-map.md",
+    "content/masters/year1/misc",
+    "content/masters/year1/03-sustainable-food/reading/_index.md",
+    "content/masters/year1/03-sustainable-food/08-diets-consumption/_index.md",
+    "content/masters/year1/03-sustainable-food/07-food-workers/_index.md",
+    "content/masters/year1/03-sustainable-food/06-food-justice/_index.md",
+    "content/masters/year1/03-sustainable-food/04-food-poverty/reading.md",
+    "content/masters/year1/03-sustainable-food/04-food-poverty/_index.md",
+    "content/masters/year1/03-sustainable-food/00-assessment/essay.md",
+    "content/masters/year1/03-sustainable-food/00-assessment/bwyd-a-bywyd.md"
+>>>>>>> 72b0e49baa6b5b262c5b438bf28949206bedd57d
   ]
 }

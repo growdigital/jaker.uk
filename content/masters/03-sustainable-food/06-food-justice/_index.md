@@ -38,12 +38,12 @@ modified: 2026-03-04T12:18:16+00:00
 - **who decides social justice issues?**
 - Milbourne and Maderson (Aberystwyth uni) - Doing further justice to food: unravelling the complexities of justicde within urban food
 - **Food Trails project 2020** - 4 year project, 11 cities
-	- use terms fairness & equity, rather than justice
-	- ltd policy competencies - eg welfare, health, nature, all in different parts
-	- 2 main areas - food aid, and free school meals. What is possible. 
-	- some times situated in other social justice policies - eg anti-poverty
-	- policy vacuum - national govt not doing/the right things
-	- wider food networks 
+  - use terms fairness & equity, rather than justice
+  - ltd policy competencies - eg welfare, health, nature, all in different parts
+  - 2 main areas - food aid, and free school meals. What is possible. 
+  - some times situated in other social justice policies - eg anti-poverty
+  - policy vacuum - national govt not doing/the right things
+  - wider food networks 
 - ==metrics is always tricky==
 - **==Birmingham Food System Strategy==** - vision, key principles, strategy link
 - A One City Food Equality Strategy for Bristol 2022-2032 https://bristolonecity.com 
@@ -80,5 +80,5 @@ pennant and penance
 - County farms - Bwyd Powys & Food County Farms
 - Rural Wales WLocal Policy & Innovation Partnership =- website, parent organisation over FCWRW or whatever the acronym is
 - Rural Futures Wales website
-	- Project finishing 2024, used storytelling, 7 year community development dealing with co-creating futures, 20 communities, community hubs to deal with social isolation
+  - Project finishing 2024, used storytelling, 7 year community development dealing with co-creating futures, 20 communities, community hubs to deal with social isolation
 - Contact Ein Cegin - Sophie
