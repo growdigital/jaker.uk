@@ -4,7 +4,8 @@ tags:
   - blog
   - ActivityPub
   - tech
-draft: true
+  - musings
+draft: false
 date: 2026-09-15T12:24:02+01:00
 modified: 2026-09-15T12:27:36+01:00
 ---
