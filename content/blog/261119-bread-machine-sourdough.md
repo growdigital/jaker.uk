@@ -10,6 +10,7 @@ modified: 2026-11-19T21:35:12+00:00
 image: https://res.cloudinary.com/growdigital/image/upload/v1792581897/261021-bread-machine-sourdough.webp
 AltText: Sliced machine bread sourdough loaf on a plate on the left, showing the delightful crumb, a jar of sourdough starter on weighing scales, and a bag of wholemeal flour on the right
 ---
+![Sliced machine bread sourdough loaf on a plate on the left, showing the delightful crumb, a jar of sourdough starter on weighing scales, and a bag of wholemeal flour on the right](https://res.cloudinary.com/growdigital/image/upload/w_640/v1792581897/261021-bread-machine-sourdough.webp)
 ### Ingredients
 1. 1tsp salt
 2. 320g water
