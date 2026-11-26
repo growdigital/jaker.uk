@@ -5,7 +5,7 @@ tags:
   - BigTech
 draft: false
 date: 2025-11-20T19:23:04+00:00
-modified: 2025-11-20T19:26:14+00:00
+modified: 2026-11-26T21:12:54+00:00
 ---
 This was posted in a group:
 
@@ -13,7 +13,7 @@ AI Community @ CU Welsh Government has launched a new plan to embed the bene
 
 This was my response:
 
-The problem is, AI has become so broad in meaning as to become meaningless, so that the same sense can be construed from the term "algorithm", ie computers. There are applications where "algorithms" are incredibly useful, but a wholesale "let's adopt AI" is damaging because it ignores the harms of generative AI and Large Language Models, eg a list from [Emma Barnes](https://uk.linkedin.com/in/emmabarnes "https://uk.linkedin.com/in/emmabarnes"):
+The problem is, AI has become so broad in meaning as to become meaningless, so that the same sense can be construed from the term "algorithm", ie computers. There are applications where "algorithms" are incredibly useful, but a wholesale "let's adopt AI" is damaging because it ignores the harms of generative AI and Large Language Models, eg a list from [Emma Barnes](https://uk.linkedin.com/in/emmabarnes)·:
 
 AI is
 - an environmental catastrophe  
