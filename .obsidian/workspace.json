@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "content/blog/261217-tofu-bites.md",
+                "file": "content/blog/261119-bread-machine-sourdough.md",
                 "mode": "source",
-                "source": false
+                "source": true
               },
               "icon": "lucide-file",
-              "title": "261217-tofu-bites"
+              "title": "261119-bread-machine-sourdough"
             }
           }
         ]
@@ -177,8 +177,8 @@
   },
   "active": "9b734ca3ec803d06",
   "lastOpenFiles": [
-    "content/blog/261126-welsh-govt-social-media-accessibility.md",
     "content/blog/261217-tofu-bites.md",
+    "content/blog/261126-welsh-govt-social-media-accessibility.md",
     "content/blog/261119-bread-machine-sourdough.md",
     "content/blog/251120-ai-benefits.md",
     "content/blog/260915-activitypub-blog.md",
